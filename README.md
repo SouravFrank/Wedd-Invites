@@ -1,103 +1,72 @@
 # Wedd-Invites 💍
 
-A beautiful, customizable digital wedding invitation website with RSVP management, guest tracking, and elegant designs. Built for couples who want a modern, paperless way to invite guests to their special day.
+A collection of beautiful, static HTML wedding invitation pages for Debraj & Lisha's special day. Simple, elegant, and ready to share — no backend, no build step, just open in a browser.
 
-## Features
+## 📁 Invitation Versions
 
-- 🎨 **Elegant Templates** - Multiple beautiful, responsive designs to match your wedding theme
-- 📱 **Mobile-First** - Looks perfect on any device - phones, tablets, desktops
-- ✉️ **RSVP Management** - Guests can RSVP online with meal preferences, plus-ones, and special requests
-- 👥 **Guest Tracking** - Dashboard to track responses, send reminders, and manage your guest list
-- 🔗 **Shareable Links** - Unique invitation links for each guest or family
-- 🎵 **Multimedia Support** - Add photos, videos, music, and your love story timeline
-- 📍 **Event Details** - Venue maps, accommodation info, registry links, and schedule
-- 🌐 **Multi-language** - Support for multiple languages for international guests
-- 🔒 **Privacy-First** - Secure, private invitations with optional password protection
+| Version | Description | Preview |
+|---------|-------------|---------|
+| `Debraj_Lisha_V1.html` | Classic elegant design with floral accents | [View](Debraj_Lisha_V1.html) |
+| `Debraj_Lisha_V2.html` | Modern minimalist with photo gallery | [View](Debraj_Lisha_V2.html) |
+| `Debraj_Lisha_V3.html` | Interactive with music & animations | [View](Debraj_Lisha_V3.html) |
 
-## Tech Stack
+## ✨ Features
 
-- **Frontend**: React + TypeScript + Tailwind CSS
-- **Backend**: Node.js + Express
-- **Database**: PostgreSQL
-- **Auth**: JWT-based authentication
-- **Deployment**: Vercel / Netlify
+- 🎨 **Multiple Designs** - Three distinct invitation styles to choose from
+- 📱 **Fully Responsive** - Looks perfect on mobile, tablet, and desktop
+- 🎵 **Multimedia** - Background music support (see `assets/`)
+- 🖼️ **Optimized Images** - Compressed WebP format for fast loading
+- 🔗 **Zero Dependencies** - Pure HTML/CSS/JS, works anywhere
+- 🌐 **Easy to Deploy** - Host on GitHub Pages, Netlify, Vercel, or any static host
 
-## Getting Started
+## 🚀 Quick Start
 
-### Prerequisites
-
-- Node.js 18+
-- PostgreSQL 14+
-- npm or yarn
-
-### Installation
+### View Locally
 
 ```bash
-# Clone the repository
+# Clone and open any HTML file directly in your browser
 git clone https://github.com/SouravFrank/Wedd-Invites.git
 cd Wedd-Invites
-
-# Install dependencies
-npm install
-
-# Set up environment variables
-cp .env.example .env
-# Edit .env with your configuration
-
-# Set up the database
-npm run db:migrate
-npm run db:seed
-
-# Start development server
-npm run dev
+open Debraj_Lisha_V1.html  # or V2, V3
 ```
 
-## Project Structure
+### Deploy to GitHub Pages
+
+1. Go to **Settings → Pages** in this repository
+2. Select **Deploy from branch** → `main` → `/ (root)`
+3. Your invitations will be live at `https://souravfrank.github.io/Wedd-Invites/`
+
+### Deploy to Netlify/Vercel
+
+Drag & drop the folder, or connect the repo — zero config needed.
+
+## 📂 Project Structure
 
 ```
 Wedd-Invites/
-├── client/                 # React frontend
-│   ├── src/
-│   │   ├── components/    # Reusable UI components
-│   │   ├── pages/         # Page components
-│   │   ├── hooks/         # Custom React hooks
-│   │   ├── utils/         # Utility functions
-│   │   └── styles/        # Global styles & Tailwind config
-│   └── public/            # Static assets
-├── server/                 # Express backend
-│   ├── src/
-│   │   ├── routes/        # API routes
-│   │   ├── controllers/   # Route controllers
-│   │   ├── models/        # Database models
-│   │   ├── middleware/    # Custom middleware
-│   │   └── utils/         # Utility functions
-│   └── prisma/            # Database schema & migrations
-└── shared/                 # Shared types & utilities
+├── Debraj_Lisha_V1.html      # Invitation version 1
+├── Debraj_Lisha_V2.html      # Invitation version 2
+├── Debraj_Lisha_V3.html      # Invitation version 3
+└── assets/
+    ├── bride_lisha.webp      # Bride photo (optimized)
+    ├── groom_debraj.webp     # Groom photo (optimized)
+    └── Rote Gachey Khobor - Debraj Lisha.mp3  # Background music
 ```
 
-## Deployment
+## 🎨 Customization
 
-### Vercel (Frontend) + Railway/Render (Backend)
+Edit any `.html` file to personalize:
+- Names, date, venue details
+- Color scheme (CSS variables at top of each file)
+- Photos (replace files in `assets/`)
+- Music (replace MP3 in `assets/`)
+- Text content and schedule
 
-1. Push to GitHub
-2. Connect repository to Vercel for frontend
-3. Connect repository to Railway/Render for backend
-4. Configure environment variables
-5. Deploy!
+## 📄 License
 
-## Contributing
+Distributed under the MIT License. Free to use and customize for your own wedding!
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-3. Push to the branch (`git push origin feature/AmazingFeature`)
-4. Open a Pull Request
-
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
-## Contact
+## 💌 Contact
 
 Sourav Frank - [@SouravFrank](https://github.com/SouravFrank)
 
@@ -105,4 +74,4 @@ Project Link: [https://github.com/SouravFrank/Wedd-Invites](https://github.com/S
 
 ---
 
-Made with ❤️ for couples everywhere
+Made with ❤️ for Debraj & Lisha

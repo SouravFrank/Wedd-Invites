@@ -1012,13 +1012,13 @@
     }
 
     .person .medallion img {
-      width: 118px;
-      height: 118px;
+      width: 122px;
+      height: 122px;
       border-radius: 50%;
       object-fit: cover;
-      object-position: center top;
+      object-position: center;
       border: 2px solid var(--gold);
-      background: var(--bg-2);
+      background: #FDC018;
       box-shadow: 0 6px 18px rgba(88, 18, 31, .16);
     }
 
@@ -1301,50 +1301,138 @@
       color: var(--ink)
     }
 
-    .venue-line {
+    .ti-body.venue-line {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      column-gap: .55rem;
-      row-gap: .55rem
+      justify-content: space-between;
+      column-gap: .7rem;
+      row-gap: .45rem
     }
 
-    .venue-line .ti-line {
-      display: inline
+    .ti-body.venue-line .ti-line {
+      display: inline;
+      line-height: 1.4
+    }
+
+    .tl-info li.tl-venues {
+      display: block;
+      margin-top: .15rem
+    }
+
+    .venue-group {
+      background: rgba(241, 229, 207, .45);
+      border: 1px solid rgba(196, 154, 69, .4);
+      border-radius: 11px;
+      padding: .68rem .85rem;
+    }
+
+    .venue-group-head {
+      display: flex;
+      align-items: center;
+      gap: .45rem;
+      padding-bottom: .45rem;
+      margin-bottom: .55rem;
+      border-bottom: 1px dashed rgba(196, 154, 69, .38);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-3);
+      line-height: 1;
+    }
+
+    .venue-group-head .ti-glyph {
+      width: 15px;
+      height: 15px;
+      margin-top: 0;
+    }
+
+    .venue-side {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .7rem;
+    }
+
+    .venue-side+.venue-side {
+      margin-top: .58rem;
+      padding-top: .58rem;
+      border-top: 1px dashed rgba(196, 154, 69, .32);
+    }
+
+    .vs-info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: .22rem;
+      min-width: 0;
+    }
+
+    .vs-info .ti-line {
+      line-height: 1.35;
+      font-size: .96rem;
     }
 
     .vs-side {
       flex: none;
       display: inline-flex;
       align-items: center;
-      font-size: 14px;
-      font-weight: 500;
+      font-size: 10.5px;
+      font-weight: 600;
       letter-spacing: .14em;
+      line-height: 1.2;
       text-transform: uppercase;
       color: #FFF6E8;
       background: var(--sindoor);
       border-radius: 999px;
-      padding: .12rem .7rem;
+      padding: .16rem .56rem;
+    }
+
+    .vs-groom {
+      background: var(--maroon);
+    }
+
+    .vs-bride {
+      background: var(--sindoor);
     }
 
     .dir-link {
+      flex: none;
       display: inline-flex;
       align-items: center;
-      min-height: 44px;
-      padding: .35rem 1.05rem;
-      border: 1px solid var(--gold);
+      justify-content: center;
+      gap: .35rem;
+      padding: .34rem .72rem;
+      border: 1px solid rgba(196, 154, 69, .7);
       border-radius: 999px;
+      background: rgba(255, 251, 241, .75);
       color: var(--gold-3);
-      font-size: 14px;
-      font-weight: 500;
-      letter-spacing: .12em;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      line-height: 1;
       text-transform: uppercase;
       text-decoration: none;
-      transition: background-color .25s ease, color .25s ease;
+      white-space: nowrap;
+      transition: background-color .22s ease, border-color .22s ease, color .22s ease, transform .2s ease;
+    }
+
+    .dir-link svg {
+      width: 13px;
+      height: 13px;
+      flex: none;
+      display: block;
     }
 
     .dir-link:hover {
-      background: rgba(196, 154, 69, .14)
+      background: rgba(196, 154, 69, .18);
+      border-color: var(--gold);
+      color: var(--maroon);
+    }
+
+    .dir-link:active {
+      transform: scale(.97);
     }
 
     @media(min-width:900px) {
@@ -2422,7 +2510,11 @@
                   <div class="ti-body venue-line">
                     <span class="ti-line">Basanti Niwas</span>
                     <a class="dir-link" href="https://maps.app.goo.gl/QLm1rw1YoQfTBxLv9" target="_blank"
-                      rel="noopener">Directions</a>
+                      rel="noopener" aria-label="Directions to Basanti Niwas">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#i-pin" />
+                      </svg><span>Directions</span>
+                    </a>
                   </div>
                 </li>
               </ul>
@@ -2459,24 +2551,38 @@
                     </svg></span>
                   <div class="ti-body"><span class="ti-line">11:00 AM</span></div>
                 </li>
-                <li>
-                  <span class="ti-glyph" aria-hidden="true"><svg viewBox="0 0 24 24">
-                      <use href="#i-pin" />
-                    </svg></span>
-                  <div class="ti-body venue-line">
-                    <span class="vs-side">Groom</span><span class="ti-line">Shibpur Pragati Sangha club</span>
-                    <a class="dir-link" href="https://maps.app.goo.gl/XG79CiNTM5ua4ZoE9" target="_blank"
-                      rel="noopener">Directions</a>
-                  </div>
-                </li>
-                <li>
-                  <span class="ti-glyph" aria-hidden="true"><svg viewBox="0 0 24 24">
-                      <use href="#i-pin" />
-                    </svg></span>
-                  <div class="ti-body venue-line">
-                    <span class="vs-side">Bride</span><span class="ti-line">Basanti Niwas</span>
-                    <a class="dir-link" href="https://maps.app.goo.gl/QLm1rw1YoQfTBxLv9" target="_blank"
-                      rel="noopener">Directions</a>
+                <li class="tl-venues">
+                  <div class="venue-group">
+                    <div class="venue-group-head">
+                      <span class="ti-glyph" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <use href="#i-pin" />
+                        </svg></span>
+                      <span>Venues</span>
+                    </div>
+                    <div class="venue-side">
+                      <div class="vs-info">
+                        <span class="vs-side vs-groom">Groom</span>
+                        <span class="ti-line">Shibpur Pragati Sangha club</span>
+                      </div>
+                      <a class="dir-link" href="https://maps.app.goo.gl/XG79CiNTM5ua4ZoE9" target="_blank"
+                        rel="noopener" aria-label="Directions to Groom's venue: Shibpur Pragati Sangha club">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <use href="#i-pin" />
+                        </svg><span>Directions</span>
+                      </a>
+                    </div>
+                    <div class="venue-side">
+                      <div class="vs-info">
+                        <span class="vs-side vs-bride">Bride</span>
+                        <span class="ti-line">Basanti Niwas</span>
+                      </div>
+                      <a class="dir-link" href="https://maps.app.goo.gl/QLm1rw1YoQfTBxLv9" target="_blank"
+                        rel="noopener" aria-label="Directions to Bride's venue: Basanti Niwas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <use href="#i-pin" />
+                        </svg><span>Directions</span>
+                      </a>
+                    </div>
                   </div>
                 </li>
               </ul>
@@ -2516,24 +2622,38 @@
                     </svg></span>
                   <div class="ti-body"><span class="ti-line">9:00 AM</span></div>
                 </li>
-                <li>
-                  <span class="ti-glyph" aria-hidden="true"><svg viewBox="0 0 24 24">
-                      <use href="#i-pin" />
-                    </svg></span>
-                  <div class="ti-body venue-line">
-                    <span class="vs-side">Groom</span><span class="ti-line">Shibpur Pragati Sangha club</span>
-                    <a class="dir-link" href="https://maps.app.goo.gl/XG79CiNTM5ua4ZoE9" target="_blank"
-                      rel="noopener">Directions</a>
-                  </div>
-                </li>
-                <li>
-                  <span class="ti-glyph" aria-hidden="true"><svg viewBox="0 0 24 24">
-                      <use href="#i-pin" />
-                    </svg></span>
-                  <div class="ti-body venue-line">
-                    <span class="vs-side">Bride</span><span class="ti-line">Basanti Niwas</span>
-                    <a class="dir-link" href="https://maps.app.goo.gl/QLm1rw1YoQfTBxLv9" target="_blank"
-                      rel="noopener">Directions</a>
+                <li class="tl-venues">
+                  <div class="venue-group">
+                    <div class="venue-group-head">
+                      <span class="ti-glyph" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <use href="#i-pin" />
+                        </svg></span>
+                      <span>Venues</span>
+                    </div>
+                    <div class="venue-side">
+                      <div class="vs-info">
+                        <span class="vs-side vs-groom">Groom</span>
+                        <span class="ti-line">Shibpur Pragati Sangha club</span>
+                      </div>
+                      <a class="dir-link" href="https://maps.app.goo.gl/XG79CiNTM5ua4ZoE9" target="_blank"
+                        rel="noopener" aria-label="Directions to Groom's venue: Shibpur Pragati Sangha club">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <use href="#i-pin" />
+                        </svg><span>Directions</span>
+                      </a>
+                    </div>
+                    <div class="venue-side">
+                      <div class="vs-info">
+                        <span class="vs-side vs-bride">Bride</span>
+                        <span class="ti-line">Basanti Niwas</span>
+                      </div>
+                      <a class="dir-link" href="https://maps.app.goo.gl/QLm1rw1YoQfTBxLv9" target="_blank"
+                        rel="noopener" aria-label="Directions to Bride's venue: Basanti Niwas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <use href="#i-pin" />
+                        </svg><span>Directions</span>
+                      </a>
+                    </div>
                   </div>
                 </li>
               </ul>
@@ -2581,7 +2701,11 @@
                   <div class="ti-body venue-line">
                     <span class="ti-line">Bhairabi Bhavan</span>
                     <a class="dir-link" href="https://maps.app.goo.gl/J8fkwQh6SadKLySc8" target="_blank"
-                      rel="noopener">Directions</a>
+                      rel="noopener" aria-label="Directions to Bhairabi Bhavan">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#i-pin" />
+                      </svg><span>Directions</span>
+                    </a>
                   </div>
                 </li>
               </ul>
@@ -2634,7 +2758,11 @@
                   <div class="ti-body venue-line">
                     <span class="ti-line">Shibpur Pragati Sangha club</span>
                     <a class="dir-link" href="https://maps.app.goo.gl/XG79CiNTM5ua4ZoE9" target="_blank"
-                      rel="noopener">Directions</a>
+                      rel="noopener" aria-label="Directions to Shibpur Pragati Sangha club">
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <use href="#i-pin" />
+                      </svg><span>Directions</span>
+                    </a>
                   </div>
                 </li>
               </ul>
